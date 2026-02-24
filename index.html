@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Catálogo de Servicios Premium – Ftstreaming</title>
-  <style>
+  <title>Catálogo de Servicios Premium – ftsore</title>
+ <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -256,8 +256,43 @@ body::before {
     opacity:.02;
     filter:blur(3px);
   }
+}.card-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 15px;
+}
+
+.card-content input {
+  margin-right: 10px;
+}
+
+.card-content .info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-content .name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.card-content .description {
+  font-size: 13px;
+  color: #aaa;
+  line-height: 1.3;
+}
+
+.card-content .price {
+  font-weight: bold;
+  color: #ff4d4d;
+  white-space: nowrap;
 }
 </style>
+
 </head>
 <body>
  <header>
@@ -268,9 +303,8 @@ body::before {
   </div>
 
   <div class="header-badges">
-    <span class="badge">✅ +300 cuentas activadas</span>
-    <span class="badge">⭐ Clientes activos todos los meses</span>
-    <span class="badge">🏆 Servicio recomendado</span>
+    <span class="badge">✅ +500 cuentas activadas</span>
+     <span class="badge">🏆 Servicio recomendado</span>
     <span class="badge">💬 Atención personalizada</span>
     <span class="badge">⚡ Entrega inmediata</span>
     <span class="badge">🔰 Soporte</span>
@@ -314,12 +348,13 @@ body::before {
       <p class="subtext">Precio por pantalla.</p>
       <div class="card-list">
         <div class="card"><label><input type="checkbox" data-name="Netflix Original 1 Disp." data-price="6000" /><span class="name">🎬 Netflix Original 1 Disp.</span><span class="price">$6000</span></label></div>
-        <div class="card"><label><input type="checkbox" data-name="Netflix Standard Cuenta completa" data-price="10000" /><span class="name">🎬 Netflix Standard Cuenta completa</span><span class="price">$10000</span></label></div>
-        <div class="card"><label><input type="checkbox" data-name="Netflix Premium Cuenta completa" data-price="15500" /><span class="name">🎬 Netflix Premium Cuenta completa</span><span class="price">$15500</span></label></div>
+        <div class="card"><label><input type="checkbox" data-name="Netflix Standard Cuenta completa" data-price="SIN STOCK" /><span class="name">🎬 Netflix Standard Cuenta completa</span><span class="price">SIN STOCK</span></label></div>
+        <div class="card"><label><input type="checkbox" data-name="Netflix Premium Cuenta completa" data-price="18900" /><span class="name">🎬 Netflix Premium Cuenta completa</span><span class="price">$18500</span></label></div>
         <div class="card"><label><input type="checkbox" data-name="Disney+ Premium 1 Disp." data-price="4900" /><span class="name">🏰 Disney+ Premium 1 Disp.</span><span class="price">$4900</span></label></div>
-        <div class="card"><label><input type="checkbox" data-name="Disney+ Cuenta Completa" data-price="128000" /><span class="name">🏰 Disney+ Cuenta Completa</span><span class="price">$12800</span></label></div>
+        <div class="card"><label><input type="checkbox" data-name="Disney+ Cuenta Completa" data-price="12800" /><span class="name">🏰 Disney+ Cuenta Completa</span><span class="price">$12800</span></label></div>
         <div class="card"><label><input type="checkbox" data-name="Amazon Prime Video 1 Disp." data-price="2900" /><span class="name">📦 Amazon Prime Video 1 Disp.</span><span class="price">$2900</span></label></div>
-        <div class="card"><label><input type="checkbox" data-name="Amazon Prime Video Cuenta Completa" data-price="4800"name">🌐 Apple TV+ 1 Disp.</span><span class="price">$4800</span></label></div>
+        <div class="card"><label><input type="checkbox" data-name="Amazon Prime Video Cuenta Completa" data-price="4800" /><span class="name">📦 Amazon Prime Video Cuenta Completa</span><span class="price">$4800</span></label></div>
+        <div class="card"><label><input type="checkbox" data-name="Apple TV+ 1 Disp." data-price="3800" /><span class="name">🌐 Apple TV+ 1 Disp.</span><span class="price">$3800</span></label></div>
         <div class="card"><label><input type="checkbox" data-name="Apple TV+ Cuenta Completa" data-price="7500" /><span class="name">🌐 Apple TV+ Cuenta Completa</span><span class="price">$7500</span></label></div>
         <div class="card"><label><input type="checkbox" data-name="Max (HBO) 1 Disp" data-price="2900" /><span class="name">🔮 Max (HBO) 1 Disp</span><span class="price">$2900</span></label></div>
         <div class="card"><label><input type="checkbox" data-name="Max (HBO) Cuenta Completa" data-price="4800" /><span class="name">🔮 Max (HBO) Cuenta Completa</span><span class="price">$4800</span></label></div>
@@ -391,15 +426,29 @@ body::before {
 
     <!-- TV Online -->
     <section id="tvonline">
-      <h2>📡 Servicios de TV Online</h2>
+      <h2>📡 Servicios de TV Online Android</h2>
       <p class="subtext">Consultá disponibilidad y precios.</p>
       <div class="card-list">
-        <div class="card"><label><input type="checkbox" data-name="Paquetes TV Online" data-price="CONSULTAR" /><span class="name">Paquetes TV Online</span><span class="price">Consultar</span></label></div>
-        <div class="card"><label><input type="checkbox" data-name="Paquetes TV Online Android" data-price="CONSULTAR" /><span class="name">Paquetes TV Online Para Android</span><span class="price">Consultar</span></label></div>
+        
+        <div class="card">
+  <label class="card-content">
+    <input type="checkbox" data-name="Paquetes TV Online" data-price="CONSULTAR" />
+
+    <div class="info">
+      <span class="name">Paquetes TV Online Android TV</span>
+
+      <span class="description">
+        Pack Fútbol Argentina · TV en vivo · Canales premium · Películas y Series de todas las pa+lataformas On Demand "Hasta 3 dispositivos"
+      </span>
+    </div>
+
+    <span class="price">Consultar</span>
+  </label>
+</div>
         <div class="card"><label><input type="checkbox" data-name="Paquetes TV Online Smart TV" data-price="CONSULTAR" /><span class="name">Paquetes TV Online Para Smart TV</span><span class="price">Consultar</span></label></div>
         <div class="card"><label><input type="checkbox" data-name="Paquetes TV Online Roku" data-price="CONSULTAR" /><span class="name">Paquetes TV Online para Roku</span><span class="price">Consultar</span></label></div>
         <div class="card"><label><input type="checkbox" data-name="Flow Full 1 dispositivo" data-price="6000" /><span class="name">Flow Full 1 dispositivo</span><span class="price">$6000</span></label></div>
-        <div class="card"><label><input type="checkbox" data-name="Flow Full Cuenta completa" data-price="10500" /><span class="name">Flow Full Cuenta COMPLETA</span><span class="price">$10500</span></label></div>
+        <div class="card"><label><input type="checkbox" data-name="Flow Full Cuenta completa" data-price="11000" /><span class="name">Flow Full Cuenta COMPLETA</span><span class="price">$11000</span></label></div>
       </div>
     </section>
 
@@ -426,6 +475,18 @@ body::before {
       ¿Necesitás algo especial? <a href="#" id="linkWsFooter">Escribime</a>.
     </footer>
   </main>
+  <div id="resumenPedido" style="max-width:900px;margin:0 auto 12px;padding:16px;border-radius:16px;border:1px solid #242a3a;background:#141823;display:none;">
+  <div style="font-weight:700;margin-bottom:8px;">🧾 Resumen del pedido</div>
+  <div id="listaResumen" style="font-size:.95rem;color:#aab1c5;"></div>
+  <div style="display:flex;justify-content:space-between;margin-top:12px;font-weight:800;">
+    <span>Total estimado</span>
+    <span id="totalPedido" style="color:#e05252;">$0</span>
+  </div>
+  <div id="msgCombo" style="margin-top:6px;font-size:.85rem;color:#8bb8ff;display:none;">
+    🔥 Tenés combo activo con descuento
+  </div>
+</div>
+
 
   <div class="cta-wrapper">
     <button id="btnEnviar" aria-label="Enviar pedido por WhatsApp">✅ ACTIVAR AHORA POR WHATSAPP</button>
@@ -445,31 +506,43 @@ body::before {
     });
 
     function armarMensaje() {
-      const checks = document.querySelectorAll('input[type="checkbox"]:checked');
-      if (!checks.length) {
-        return "Hola! Quiero info sobre tus servicios.";
-      }
-      const items = [];
-      checks.forEach(ch => {
-        const nombre = ch.getAttribute('data-name') || ch.nextElementSibling?.textContent?.trim() || 'Servicio';
-        const price = (ch.getAttribute('data-price') || '').toString().trim();
-        if(price && price.toUpperCase() !== 'CONSULTAR'){
-          items.push(`${nombre} - $${price}`);
-        } else {
-          items.push(`${nombre} - Consultar`);
-        }
-      });
-      const cuerpo = items.join('\n');
-      return `Hola! Quiero pedir/consultar:\n${cuerpo}\n---\nHola vengo desde tu página web!!!.`;
-    }
+  const checks = document.querySelectorAll('input[type="checkbox"]:checked');
 
-    function enviarWhatsApp() {
-      const msg = encodeURIComponent(armarMensaje());
-      // número en formato internacional (sin espacios ni signos): ajustar si necesitás otro
-      const telefono = '5492657219227';
-      const url = `https://wa.me/${telefono}?text=${msg}`;
-      window.open(url, '_blank');
+  if (!checks.length) {
+    return "Hola! Quiero info sobre tus servicios.";
+  }
+
+  let total = 0;
+  let items = [];
+
+  checks.forEach(ch => {
+    const nombre = ch.getAttribute('data-name');
+    const precio = parseInt(ch.getAttribute('data-price'));
+
+    if (!isNaN(precio)) {
+      total += precio;
+      items.push(`• ${nombre} – $${precio}`);
+    } else {
+      items.push(`• ${nombre} – Consultar`);
     }
+  });
+
+  let msg =
+`Hola! Quiero activar los siguientes servicios 👇
+
+${items.join('\n')}
+
+💰 Total estimado: $${total}
+`;
+
+  if (checks.length >= 2) {
+    msg += `\n🔥 Consulto precio combo por varios servicios\n`;
+  }
+
+  msg += `\nVengo desde tu página web. Quedo atento 👍`;
+
+  return msg;
+}
 
     document.getElementById('btnEnviar').addEventListener('click', enviarWhatsApp);
     document.getElementById('linkWsFooter').addEventListener('click', function(e){ e.preventDefault(); enviarWhatsApp(); });
@@ -488,8 +561,51 @@ body::before {
         parent.dispatchEvent(new Event('change'));
       });
     });
+function actualizarResumen() {
+  const checks = document.querySelectorAll('input[type="checkbox"]:checked');
+  const lista = document.getElementById('listaResumen');
+  const totalEl = document.getElementById('totalPedido');
+  const box = document.getElementById('resumenPedido');
+  const comboMsg = document.getElementById('msgCombo');
+
+  let total = 0;
+  let items = [];
+
+  checks.forEach(ch => {
+    const nombre = ch.getAttribute('data-name');
+    const precio = parseInt(ch.getAttribute('data-price'));
+    if (!isNaN(precio)) {
+      total += precio;
+      items.push(`• ${nombre} – $${precio}`);
+    } else {
+      items.push(`• ${nombre} – Consultar`);
+    }
+  });
+
+  if (items.length === 0) {
+    box.style.display = 'none';
+    return;
+  }
+
+  box.style.display = 'block';
+  lista.innerHTML = items.join('<br>');
+  totalEl.textContent = `$${total}`;
+
+  // combo simple: 2 o más servicios
+  comboMsg.style.display = checks.length >= 2 ? 'block' : 'none';
+}
+
+document.querySelectorAll('input[type="checkbox"]').forEach(ch => {
+  ch.addEventListener('change', actualizarResumen);
+});
+function enviarWhatsApp() {
+  const texto = armarMensaje();
+  const numero = "5492657219227"; // EJEMPLO: Argentina +54 9 + número
+  const url = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
+  window.open(url, "_blank");
+}
+
 
   </script>
 </body>
 </html>
-
